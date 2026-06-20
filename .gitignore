@@ -1,0 +1,29 @@
+# ── Compiled binaries (no extension) ────────────────────────────────
+# The Makefiles build  <name>.cu  ->  <name>  (an executable with no
+# file extension). Git cannot match "files without an extension"
+# directly, so we ignore everything, then re-allow sources, docs and the
+# few known extensionless files we DO want tracked.
+*
+!*/
+!*.*
+!Makefile
+!.gitignore
+!.gitkeep
+
+# ── Build / object artifacts ────────────────────────────────────────
+*.o
+*.out
+build/
+
+# ── Profiler outputs (ncu / nsys) ───────────────────────────────────
+*.ncu-rep
+*.nsys-rep
+*.qdrep
+
+# ── OS / editor cruft ───────────────────────────────────────────────
+.DS_Store
+.vscode/
+*.swp
+
+# ── Tooling state (not part of the project) ─────────────────────────
+.omc/
